@@ -22,9 +22,11 @@ Azur Promilia cheat , support CN
 - Movement speed
 - God Mode
 - Damage multiplier
+- Attack multiplier
 - skill no cd
 - ultimate no cd
 - unlimited dodge
+- noclip
 
 
 **World:**
@@ -36,6 +38,8 @@ Azur Promilia cheat , support CN
 - auto pickup
 - auto open cheats
 - pick up in range
+- auto unlock nearby nodes
+- unlock all in current scene
 
 **Visual:**
 - esp
