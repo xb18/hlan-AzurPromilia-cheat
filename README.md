@@ -40,6 +40,10 @@ Azur Promilia cheat , support CN
 - pick up in range
 - auto unlock nearby nodes
 - unlock all in current scene
+- kill aura
+- auto puzzle
+- monster gather
+- auto collect nearby star cores
 
 **Visual:**
 - esp
@@ -51,6 +55,7 @@ Azur Promilia cheat , support CN
 - teleport targets
 
 **Misc:**
+- peeking
 - entity index
 
 **Settings:**
