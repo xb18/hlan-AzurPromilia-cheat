@@ -1,3 +1,5 @@
+**声明**：本工具完全免费，如果你是买的那么你被骗了，仅供个人学习与研究交流。
+
 <img width="1602" height="938" alt="屏幕截图 2026-11-26 094028" src="https://github.com/user-attachments/assets/90a97cfc-a8c7-4301-8fcd-5b4ea351ceb4" />
 <img width="1602" height="938" alt="屏幕截图 2026-11-26 094017" src="https://github.com/user-attachments/assets/f3721639-7e78-4c56-b5fd-310ccfb33ea9" />
 
